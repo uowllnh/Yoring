@@ -1,0 +1,878 @@
+[
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promax15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promax15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_detail.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/detail.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_user_plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/user_plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_main_button3.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/main_button3.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kt_membership.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kt_membership.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_full_heart.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/full_heart.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_img_1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/img_1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_netflix_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/netflix_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zflip6mint.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zflip6mint.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_til16plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/til16plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_data2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/data2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ani_logo.gif.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ani_logo.gif"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_prowhite.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/prowhite.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus16pink.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus16pink.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pro14.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pro14.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s24_ultra.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s24_ultra.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promax14.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promax14.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_rectangle.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/rectangle.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_netflix_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/netflix_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_finder.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/finder.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_main_button2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/main_button2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/xml_backup_rules.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_my_choice_list.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/my_choice_list.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_marine16plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/marine16plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_img_2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/img_2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/menu_bottom_navigation_menu.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/menu/bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_arrow_bottom.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/arrow_bottom.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nanumslite.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nanumslite.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_skt_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/skt_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promaxblack.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promaxblack.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_bg_appcolorwhite_radius.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/bg_appcolorwhite_radius.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_smt_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/smt_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_white16plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/white16plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15green.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15green.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nixgonebold.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nixgonebold.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pro15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pro15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_disney_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/disney_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_my_choice.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_my_choice.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_semidnight.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/semidnight.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_a15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_a15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_top4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/top4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_z_fold4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_z_fold4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pronatural.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pronatural.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_simple.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/simple.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_not_use.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/not_use.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_unapple.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/unapple.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_detail_recommend.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/detail_recommend.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kt_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kt_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_membership1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_membership1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15blue.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15blue.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kt_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kt_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pink16.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pink16.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ad3.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ad3.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promaxblue.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promaxblue.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_wavve_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/wavve_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_speed.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/speed.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_data1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/data1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_profile.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/profile.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zflip6silvershadow.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zflip6silvershadow.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_mypage.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_mypage.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_telecom1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/telecom1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zfold6navy.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zfold6navy.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_splash.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_problue.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/problue.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_skt_membership.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/skt_membership.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_problack.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/problack.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_use.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/use.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zflip6blue.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zflip6blue.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_whole_menu.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/whole_menu.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_tving_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/tving_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_uplus_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/uplus_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_detail_recommend1.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_detail_recommend1.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zfold6silvershadow.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zfold6silvershadow.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_all_plan.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_all_plan.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_main8.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_main8.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_speed1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/speed1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_sk_7mobile_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/sk_7mobile_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_change_profile.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/change_profile.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ad2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ad2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nanumsbold.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nanumsbold.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_se.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/se.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_news1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/news1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_hello_mobile_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/hello_mobile_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_custom_button.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/custom_button.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_speed2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/speed2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_imv_price.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/imv_price.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s23_ultra.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s23_ultra.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s23_fe.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s23_fe.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_marine16.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/marine16.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ad1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ad1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_youtube_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/youtube_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_a34.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_a34.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_main_button4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/main_button4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pink16plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pink16plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus14.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus14.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_empty_heart.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/empty_heart.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_home1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_home1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_top3.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/top3.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_selector_bottom_navigation_item.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/selector_bottom_navigation_item.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_green15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/green15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_login.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_z_fold5.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_z_fold5.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_black14.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/black14.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_lg_membership.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/lg_membership.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus16white.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus16white.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_uplus_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/uplus_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_custom_font_family.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/custom_font_family.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_youtube_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/youtube_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_price1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/price1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_news3.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/news3.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_tving_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/tving_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_custom_spinner_item.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/custom_spinner_item.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s23_plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s23_plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nanumsregular.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nanumsregular.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_user.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/user.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_menu_script.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_menu_script.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15black.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15black.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nixgonelite.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nixgonelite.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_z_flip5.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_z_flip5.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_price2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/price2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_news4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/news4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_skt_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/skt_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus16black.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus16black.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_allsub.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/allsub.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_wavve_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/wavve_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_sered.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/sered.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus16til.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus16til.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_mypage1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_mypage1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_change_model.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/change_model.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kt_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kt_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_all_menu.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_all_menu.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_news2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/news2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_lg_u_plus_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/lg_u_plus_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s24_plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s24_plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_z_flip4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_z_flip4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_telecom2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/telecom2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kakao_login_medium_wide.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kakao_login_medium_wide.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus16marine.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus16marine.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_news5.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/news5.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nixgoneregular.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nixgoneregular.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_all_telecom.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/all_telecom.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_tplus_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/tplus_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/font_nanumsbold_e.ttf.flat",
+        "source": "com.example.yoringmain.app-main-49:/font/nanumsbold_e.ttf"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_black15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/black15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_list_item.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/list_item.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_black16plus.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/black16plus.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_white16.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/white16.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_a25.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_a25.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_home.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_home.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promaxnatural.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promaxnatural.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15yellow.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15yellow.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_promaxwhite.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/promaxwhite.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_simple_recommend.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_simple_recommend.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_model.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/model.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_seekbar_data.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/seekbar_data.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_rounded_corners_background.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/rounded_corners_background.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_snowman_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/snowman_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_profile_shape.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/profile_shape.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_chain.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_chain.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_telsearch.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_telsearch.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_all_sub.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/all_sub.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s23.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s23.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_a24.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_a24.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_yoring_icon.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/yoring_icon.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_heart_2.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/heart_2.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zfold6pink.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zfold6pink.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_seekbar_tumb.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/seekbar_tumb.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_phone2.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_phone2.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_s24.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_s24.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_zflip6yellow.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/zflip6yellow.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_black16.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/black16.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_detail_recommend2.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_detail_recommend2.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_freet_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/freet_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_til16.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/til16.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_blue15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/blue15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_top1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/top1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_plus15pink.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/plus15pink.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_imv_data.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/imv_data.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_phone1.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_phone1.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_main_button1.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/main_button1.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_skt_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/skt_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_kt_m_mobile_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/kt_m_mobile_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_sestarlight.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/sestarlight.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/mipmap-anydpi-v33_ic_launcher.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/mipmap-anydpi-v33/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_galaxy_quantum4.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/galaxy_quantum4.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_simple_recommend.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/simple_recommend.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_chooseapple.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/chooseapple.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_img.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/img.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_pink15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/pink15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_choosesamsung.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/choosesamsung.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_yellow15.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/yellow15.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_main_page.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_main_page.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_use_data.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/use_data.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_img_3.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/img_3.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_unsamsung.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/unsamsung.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_disney_not_pick.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/disney_not_pick.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_yoring_logo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/yoring_logo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_change_tel.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/change_tel.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_bg_appcolor_radius.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/bg_appcolor_radius.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_top.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/top.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/drawable_yoringlogo.png.flat",
+        "source": "com.example.yoringmain.app-main-49:/drawable/yoringlogo.png"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_my_page.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_my_page.xml"
+    },
+    {
+        "merged": "com.example.yoringmain.app-debug-47:/layout_activity_choose_plan.xml.flat",
+        "source": "com.example.yoringmain.app-main-49:/layout/activity_choose_plan.xml"
+    }
+]

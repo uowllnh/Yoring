@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DetailRecommend1">
+
+    <androidx.appcompat.widget.Toolbar
+        android:layout_marginBottom="10dp"
+        android:id="@+id/toolbar7"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#00FFFFFF"
+        android:elevation="4dp"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_below="@+id/toolbar7"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp">
+
+
+            <TextView
+                android:id="@+id/tv_write_data"
+                android:layout_margin="10dp"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/nanumsbold_e"
+                android:text="1개월 실제 사용 정보를\n입력해주세요"
+                android:bufferType="spannable"
+                android:textSize="45dp" />
+
+
+            <TextView
+                android:id="@+id/tv_check_notice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="60dp"
+                android:layout_marginBottom="10dp"
+                android:fontFamily="@font/nanumsbold_e"
+                android:gravity="center"
+                android:text="현재 기기에서 수집되는 데이터량을\n자동 반영하려면 체크하세요"
+                android:textSize="26dp" />
+
+
+            <TextView
+                android:id="@+id/tv_explain"
+                android:fontFamily="@font/nanumsbold_e"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="자동 클릭 시 평균 3개월 사용량 반영"
+                android:textSize="20dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/tv_explain"
+                android:gravity="center"
+                android:layout_marginBottom="50dp"
+                android:layout_marginTop="20dp">
+
+
+                <Button
+                    android:fontFamily="@font/nanumsbold_e"
+                    android:layout_width="50dp"
+                    android:layout_height="30dp"
+                    android:text="수동"
+                    android:textSize="17dp"
+                    android:id="@+id/btn_hand_operated"
+                    android:background="@android:color/transparent"
+                    android:orientation="vertical"/>
+
+                <Button
+                    android:fontFamily="@font/nanumsbold_e"
+                    android:layout_width="50dp"
+                    android:layout_height="30dp"
+                    android:text="자동"
+                    android:textSize="17dp"
+                    android:id="@+id/btn_automatic"
+                    android:background="@android:color/transparent"/>
+
+            </LinearLayout>
+
+            <SeekBar
+                android:id="@+id/seekBar_data_usage"
+                android:layout_width="400dp"
+                android:layout_height="wrap_content"
+                android:max="301"
+                android:min="0"
+                android:progressDrawable="@drawable/seekbar_data"
+                android:thumb="@drawable/seekbar_tumb"
+                android:layout_marginBottom="30dp"/>
+
+            <TextView
+                android:id="@+id/tv_print_data"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0GB"
+                android:textSize="15dp"
+                android:fontFamily="@font/nanumsbold_e"
+                android:layout_marginBottom="30dp"/>
+
+            <TextView
+                android:id="@+id/tv_write_sv"
+                android:layout_margin="50dp"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="26dp"
+                android:fontFamily="@font/nanumsbold_e"
+                android:bufferType="spannable"
+                android:text="평소 이용 중이거나\n이용하고 싶었던 서비스를\n선택해주세요" />
+
+            <HorizontalScrollView
+                android:layout_marginBottom="30dp"
+                android:id="@+id/scroll_ott"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageButton
+                        android:id="@+id/imb_netflix"
+                        android:padding="0dp"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/netflix_not_pick"/>
+
+                    <ImageButton
+                        android:id="@+id/imb_tving"
+                        android:padding="0dp"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/tving_not_pick"/>
+
+                    <ImageButton
+                        android:id="@+id/imb_wavve"
+                        android:padding="0dp"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/wavve_not_pick"/>
+
+                    <ImageButton
+                        android:id="@+id/imb_disney_plus"
+                        android:padding="0dp"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/disney_not_pick"/>
+
+                    <ImageButton
+                        android:id="@+id/imb_youtube"
+                        android:padding="0dp"
+                        android:layout_width="90dp"
+                        android:layout_height="90dp"
+                        android:scaleType="fitCenter"
+                        android:layout_marginRight="5dp"
+                        android:src="@drawable/youtube_not_pick"/>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+
+
+            <TextView
+                android:layout_marginTop="50dp"
+                android:layout_marginBottom="30dp"
+                android:gravity="center"
+                android:id="@+id/tv_family"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="가족 구성원의 통신사를\n선택해주세요"
+                android:fontFamily="@font/nanumsbold_e"
+                android:bufferType="spannable"
+                android:textSize="26dp"/>
+
+            <LinearLayout
+                android:layout_marginBottom="20dp"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:layout_marginLeft="40dp"
+                    android:layout_marginRight="15dp"
+                    android:id="@+id/family_layout1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imb_family1"
+                        android:layout_width="65dp"
+                        android:layout_height="65dp"
+                        android:scaleType="fitCenter"
+                        android:padding="0dp"
+                        android:src="@drawable/user"/>
+
+                    <TextView
+                        android:layout_marginLeft="10dp"
+                        android:id="@+id/tv_family1"
+                        android:layout_below="@+id/imb_family1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="구성원 1"
+                        android:fontFamily="@font/nanumsbold_e"
+                        android:textSize="10dp" />
+
+
+                    <Spinner
+                        android:id="@+id/spinner_family1"
+                        android:layout_width="60dp"
+                        android:layout_height="20dp"
+                        android:layout_below="@+id/tv_family1" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_marginRight="15dp"
+                    android:id="@+id/family_layout2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imb_family2"
+                        android:layout_width="65dp"
+                        android:layout_height="65dp"
+                        android:scaleType="fitCenter"
+                        android:padding="0dp"
+                        android:src="@drawable/user"/>
+
+                    <TextView
+                        android:layout_marginLeft="10dp"
+                        android:id="@+id/tv_family2"
+                        android:layout_below="@+id/imb_family2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="구성원 2"
+                        android:fontFamily="@font/nanumsbold_e"
+                        android:textSize="10dp" />
+
+                    <Spinner
+                        android:layout_below="@+id/tv_family2"
+                        android:id="@+id/spinner_family2"
+                        android:layout_width="60dp"
+                        android:layout_height="20dp" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_marginRight="15dp"
+                    android:id="@+id/family_layout3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imb_family3"
+                        android:layout_width="65dp"
+                        android:layout_height="65dp"
+                        android:scaleType="fitCenter"
+                        android:padding="0dp"
+                        android:src="@drawable/user"/>
+
+                    <TextView
+                        android:layout_marginLeft="10dp"
+                        android:id="@+id/tv_family3"
+                        android:layout_below="@+id/imb_family3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="구성원 3"
+                        android:fontFamily="@font/nanumsbold_e"
+                        android:textSize="10dp" />
+
+                    <Spinner
+                        android:layout_below="@+id/tv_family3"
+                        android:id="@+id/spinner_family3"
+                        android:layout_width="60dp"
+                        android:layout_height="20dp" />
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_marginRight="15dp"
+                    android:id="@+id/family_layout4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/imb_family4"
+                        android:layout_width="65dp"
+                        android:layout_height="65dp"
+                        android:scaleType="fitCenter"
+                        android:padding="0dp"
+                        android:src="@drawable/user"/>
+
+                    <TextView
+                        android:layout_marginLeft="10dp"
+                        android:id="@+id/tv_family4"
+                        android:layout_below="@+id/imb_family4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="구성원 4"
+                        android:fontFamily="@font/nanumsbold_e"
+                        android:textSize="10dp" />
+
+                    <Spinner
+                        android:layout_below="@+id/tv_family4"
+                        android:id="@+id/spinner_family4"
+                        android:layout_width="60dp"
+                        android:layout_height="20dp" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="해당 추천은 '23년 기준의 요금제'입니다.\n이 점 유의해주시길 바랍니다."
+                android:fontFamily="@font/nanumsbold"
+                android:textSize="15dp"/>
+
+            <Button
+                android:id="@+id/btn_find"
+                android:layout_width="80dp"
+                android:layout_height="45dp"
+                android:text="추천"
+                android:textSize="15dp"
+                android:layout_marginLeft="140dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="400dp"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

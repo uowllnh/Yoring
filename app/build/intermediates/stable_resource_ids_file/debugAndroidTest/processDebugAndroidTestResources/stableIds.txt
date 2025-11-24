@@ -1,0 +1,3 @@
+com.example.yoringmain.test:style/WhiteBackgroundTheme = 0x7f020001
+com.example.yoringmain.test:style/WhiteBackgroundDialogTheme = 0x7f020000
+com.example.yoringmain.test:string/kakao_oauth_host = 0x7f010000
