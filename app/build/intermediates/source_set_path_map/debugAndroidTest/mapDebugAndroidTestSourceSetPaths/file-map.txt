@@ -1,7 +1,0 @@
-com.example.yoringmain.test.app-tracing-1.2.0-0 /Users/un2_unhH/.gradle/caches/8.9/transforms/5ca655b5ec6270ae28c078817832fa04/transformed/tracing-1.2.0/res
-com.example.yoringmain.test.app-annotation-experimental-1.4.1-1 /Users/un2_unhH/.gradle/caches/8.9/transforms/66abdc0ef131ce146674a1855c54307c/transformed/annotation-experimental-1.4.1/res
-com.example.yoringmain.test.app-core-1.5.0-2 /Users/un2_unhH/.gradle/caches/8.9/transforms/dc485750672a37bc74a7312b3bbf3d9d/transformed/core-1.5.0/res
-com.example.yoringmain.test.app-androidTest-3 /Users/un2_unhH/AndroidStudioProjects/YoringMain/app/build/generated/res/resValues/androidTest/debug
-com.example.yoringmain.test.app-mergeDebugAndroidTestResources-4 /Users/un2_unhH/AndroidStudioProjects/YoringMain/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
-com.example.yoringmain.test.app-mergeDebugAndroidTestResources-5 /Users/un2_unhH/AndroidStudioProjects/YoringMain/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
-com.example.yoringmain.test.app-debugAndroidTest-6 /Users/un2_unhH/AndroidStudioProjects/YoringMain/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

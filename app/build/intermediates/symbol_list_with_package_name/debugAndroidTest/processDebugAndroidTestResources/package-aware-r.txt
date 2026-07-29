@@ -1,4 +1,0 @@
-com.example.yoringmain.test
-string kakao_oauth_host
-style WhiteBackgroundDialogTheme
-style WhiteBackgroundTheme
