@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">YoringMain</string>
+    <string name="success_login">구글 로그인 성공</string>
+    <string name="failed_login">구글 로그인 실패</string>
+    <string name="success_logout">로그아웃 되었습니다</string>
+    <string name="status_login">이미 로그인 되어있습니다</string>
+    <string name="change_profile_button_description">프로필 수정</string>
+    <string-array name="options_array">
+        <item>가격순</item>
+        <item>추천순</item>
+    </string-array>
+
+</resources>

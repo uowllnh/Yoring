@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#F5999999</color>
+    <color name="light_gray">#979797</color>
+    <color name="dark_gray">#F5454545</color>
+    <color name="ic_launcher_background">#8EA2D7</color>
+    <color name="seekbar_pass">#D9D9D9</color>
+    <color name="seekbar_nopass">#EF8889</color>
+    <color name="Installment">#FF5151</color>
+    <color name="transparency">#00FFFFFF</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- 배경색 -->
+    <solid android:color="#FFFFFF" />
+
+    <!-- 모서리 둥글기 -->
+    <corners android:radius="30px" />
+
+    <!-- 외곽선 설정 -->
+    <stroke
+        android:width="3px"
+        android:color="#E0E0E0" />
+
+    <!-- 내부 여백 (optional) -->
+
+</shape>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainPage">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar2"
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_marginBottom="20dp"
+        android:background="#00FFFFFF">
+    </androidx.appcompat.widget.Toolbar>
+
+
+    <ScrollView
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/toolbar2" >
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+
+        <TextView
+            android:orientation="vertical"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:fontFamily="@font/nanumsbold_e"
+            android:id="@+id/tv_write_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="원하는 데이터량과\n가격을 입력해 주세요"
+            android:textSize="25dp"/>
+
+        <TextView
+            android:id="@+id/tv_check_notice"
+            android:fontFamily="@font/nanumsbold_e"
+            android:layout_marginBottom="10dp"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="현재 기기에서 수집되는 데이터량을\n자동 반영하려면 체크하세요"
+            android:textSize="15dp"/>
+
+
+            <TextView
+                android:id="@+id/tv_explain"
+                android:fontFamily="@font/nanumsbold_e"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="자동 설정 시 평균 3개월 사용량 반영"
+                android:textSize="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="10dp" />
+
+
+
+
+            <Button
+                android:fontFamily="@font/nanumsbold_e"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="데이터량을 자동 반영합니다 ✓"
+                android:textSize="12dp"
+                android:layout_margin="30dp"
+                android:id="@+id/btn_automatic"
+                android:background="@android:color/transparent"/>
+
+
+
+        <SeekBar
+            android:id="@+id/seekBar_data_usage"
+            android:layout_width="280dp"
+            android:layout_height="wrap_content"
+            android:max="301"
+            android:min="0"
+            android:progressDrawable="@drawable/seekbar_data"
+            android:thumb="@drawable/seekbar_tumb"
+            android:layout_marginBottom="30dp"/>
+
+        <TextView
+            android:fontFamily="@font/nanumsbold_e"
+            android:id="@+id/tv_change_data"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" __ GB"
+            android:textSize="15dp"/>
+
+        <TextView
+            android:orientation="vertical"
+            android:layout_marginTop="50dp"
+            android:gravity="center"
+            android:fontFamily="@font/nanumsbold_e"
+            android:id="@+id/tv_max_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="최대 지불 가능 금액을\n입력해 주세요"
+            android:textSize="25dp"/>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="60dp"
+            android:id="@+id/Liner_max_price"
+            >
+
+        <EditText
+            android:fontFamily="@font/nanumsbold_e"
+            android:gravity="center"
+            android:id="@+id/et_max_price"
+            android:layout_width="180dp"
+            android:layout_height="wrap_content"
+            android:inputType="number" />
+
+        <TextView
+            android:fontFamily="@font/nanumsbold_e"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="원"
+            android:textSize="25dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/imb_finder"
+            android:layout_below="@id/Liner_max_price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:text="조회하기"
+            android:layout_margin="20dp"
+            android:fontFamily="@font/nanumsbold"
+            android:background="@drawable/custom_button"/>
+
+
+        <ListView
+            android:id="@+id/lv_plans"
+            android:layout_width="400dp"
+            android:layout_height="320dp"
+            android:layout_below="@+id/et_max_price"
+            android:layout_marginTop="5dp" />
+
+    </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

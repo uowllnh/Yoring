@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/yoring_icon"
+        android:label="Yoring"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar"
+        tools:targetApi="31">
+        <activity
+            android:name=".MenuScript"
+            android:exported="false"
+            android:background="@drawable/custom_button"
+            android:parentActivityName=".MainPage" />
+
+        <activity
+            android:name=".DetailRecommend2"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity8"
+            android:exported="false" />
+        <activity
+            android:name=".MyChoice"
+            android:exported="false" />
+        <activity
+            android:name=".UseData"
+            android:exported="false" />
+        <activity
+            android:name=".MyPage"
+            android:exported="false" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:launchMode="singleTask"> <!-- 추가된 부분 -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".DetailRecommend1"
+            android:exported="false"
+            android:parentActivityName=".MainPage" />
+        <activity
+            android:name=".Phone2"
+            android:exported="false" />
+        <activity
+            android:name=".AllPlan"
+            android:exported="false"
+            android:parentActivityName=".MainPage" />
+        <activity
+            android:name=".ChoosePlan"
+            android:exported="false" />
+
+        <activity
+            android:name=".Phone1"
+            android:exported="false"
+            android:parentActivityName=".MainPage" />
+
+        <activity
+            android:name=".SimepleRecommend"
+            android:exported="false"
+            android:parentActivityName=".MainPage" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true" />
+        <activity
+            android:name=".MainPage"
+            android:exported="true" />
+    </application>
+
+</manifest>
