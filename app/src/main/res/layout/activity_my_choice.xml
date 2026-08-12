@@ -76,21 +76,21 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="@drawable/rounded_corners_background" />
+            android:background="@drawable/rounded_corners" />
 
         <ListView
             android:id="@+id/choice2"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="@drawable/rounded_corners_background"/>
+            android:background="@drawable/rounded_corners"/>
 
         <ListView
             android:id="@+id/choice3"
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:background="@drawable/rounded_corners_background"/>
+            android:background="@drawable/rounded_corners"/>
 
     </LinearLayout>
 

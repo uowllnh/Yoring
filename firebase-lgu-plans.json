@@ -1,0 +1,197 @@
+{
+  "SubscriptionPlan": {
+    "LGU_7268": {
+      "sub_name": "플러스플랜130",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "무제한",
+      "message": "",
+      "sale_price": "",
+      "call": "",
+      "price": 130000
+    },
+    "LGU_7398": {
+      "sub_name": "플러스플랜115",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "무제한",
+      "message": "",
+      "sale_price": "",
+      "call": "",
+      "price": 115000
+    },
+    "LGU_7399": {
+      "sub_name": "플러스플랜105",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "무제한",
+      "message": "",
+      "sale_price": "",
+      "call": "",
+      "price": 105000
+    },
+    "LGU_7400": {
+      "sub_name": "플러스플랜95",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "무제한",
+      "message": "",
+      "sale_price": "",
+      "call": "",
+      "price": 95000
+    },
+    "LGU_7302": {
+      "sub_name": "데이터플랜MAX",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "무제한",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 85000
+    },
+    "LGU_7401": {
+      "sub_name": "데이터플랜150GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "150GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 75000,
+      "speed_limit": 5.0
+    },
+    "LGU_7402": {
+      "sub_name": "데이터플랜125GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "125GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 70000,
+      "speed_limit": 5.0
+    },
+    "LGU_7403": {
+      "sub_name": "데이터플랜95GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "95GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 68000,
+      "speed_limit": 3.0
+    },
+    "LGU_7404": {
+      "sub_name": "데이터플랜80GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "80GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 66000,
+      "speed_limit": 1.0
+    },
+    "LGU_7405": {
+      "sub_name": "데이터플랜50GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "50GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 63000,
+      "speed_limit": 1.0
+    },
+    "LGU_7406": {
+      "sub_name": "데이터플랜31GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "31GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 61000,
+      "speed_limit": 1.0
+    },
+    "LGU_7407": {
+      "sub_name": "데이터플랜24GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "24GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 59000,
+      "speed_limit": 1.0
+    },
+    "LGU_7408": {
+      "sub_name": "데이터플랜14GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "14GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 55000,
+      "speed_limit": 1.0
+    },
+    "LGU_7409": {
+      "sub_name": "데이터플랜9GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "9GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 47000,
+      "speed_limit": 0.4
+    },
+    "LGU_7410": {
+      "sub_name": "데이터플랜5GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "5GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 37000,
+      "speed_limit": 0.4
+    },
+    "LGU_7411": {
+      "sub_name": "데이터플랜1.5GB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "1.5GB",
+      "message": "기본제공",
+      "sale_price": "",
+      "call": "기본제공",
+      "price": 33000,
+      "speed_limit": 0.4
+    },
+    "LGU_7412": {
+      "sub_name": "데이터플랜750MB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "0.75GB",
+      "message": "150건",
+      "sale_price": "",
+      "call": "125분",
+      "price": 29000,
+      "speed_limit": 0.4
+    },
+    "LGU_7413": {
+      "sub_name": "데이터플랜300MB",
+      "telecom_name": "LG",
+      "usage_network": "5G",
+      "data": "0.3GB",
+      "message": "150건",
+      "sale_price": "",
+      "call": "125분",
+      "price": 28000,
+      "speed_limit": 0.4
+    }
+  }
+}

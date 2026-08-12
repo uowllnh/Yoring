@@ -8,106 +8,211 @@
     android:background="#ffffff"
     tools:context=".MainPage"
     android:fitsSystemWindows="false"
+    android:layout_marginHorizontal="20dp"
+    android:layout_marginTop="50dp"
+
     >
 
-    <RelativeLayout
-        android:id="@+id/top_frame"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
-        >
-
-    <FrameLayout
-        android:id="@+id/imb_top"
-        android:layout_width="match_parent"
-        android:layout_height="90dp"
-        android:padding="10dp"
-        android:scaleType="fitCenter"
-        android:layout_margin="15dp"
-        android:background="@drawable/top"
-
-        />
-
-
-
-    <LinearLayout
-        android:gravity="center"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:id="@+id/linear_sub_plan"
-        >
-
-
-        <TextView
-            android:layout_marginTop="40dp"
-            android:layout_centerHorizontal="true"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="요금제 입력하려면 선택"
-            android:fontFamily="@font/nanumsbold_e"
-            android:id="@+id/tv_sub_yet"
-            android:translationZ="11dp"/>
-
-        <TextView
-            android:layout_marginTop="15dp"
-            android:visibility="gone"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:id="@+id/tv_current_sub"
-            android:fontFamily="@font/nanumsbold_e"
-            android:text="현재 사용 중인 요금제"
-            android:textSize="15dp"
-            android:translationZ="11dp"/>
-
-        <TextView
-            android:layout_marginTop="10dp"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:id="@+id/tv_current_sub_name"
-            android:fontFamily="@font/nanumsbold_e"
-            android:visibility="gone"
-            android:textSize="22dp"/>
-
-    </LinearLayout>
-    </RelativeLayout>
-
     <ScrollView
-        android:layout_marginBottom="20dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/top_frame" >
-
-        <RelativeLayout
+         >
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="wrap_content" >
-
-            <androidx.viewpager2.widget.ViewPager2
-                android:id="@+id/viewPager"
-                android:layout_width="350dp"
-                android:layout_height="200dp"
-                android:layout_centerHorizontal="true"
-                android:layout_marginTop="20dp"/>
-
-            <ImageView
-                android:layout_centerHorizontal="true"
-                android:scaleType="fitCenter"
-                android:background="@android:color/transparent"
-                android:layout_margin="20dp"
-                android:layout_width="350dp"
-                android:layout_height="200dp"
-                android:src="@drawable/ad1"
-                android:id="@+id/img_ad"/>
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
 
             <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="안녕하세요!\n똑똑한 통신 생활을 시작해 볼까요?"/>
+
+
+
+
+                <RelativeLayout
+                    android:id="@+id/top_frame"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                        <FrameLayout
+                            android:id="@+id/plan_layout"
+                            android:layout_alignParentBottom="true"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="15dp"
+                            android:layout_marginTop="30dp"
+                            android:background="@drawable/str_rounded_corners"
+                            >
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:orientation="vertical"
+                                >
+
+                                <TextView
+                                    android:id="@+id/nowplan"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:fontFamily="@font/nanumsbold_e"
+                                    android:textSize="10dp"
+                                    android:background="@drawable/gradient"
+                                    android:text="현재 사용 중인 요금제"
+                                    android:textColor="@color/white"
+                                    android:paddingHorizontal="10dp"
+                                    android:paddingVertical="5dp"
+                                    />
+
+                            <TextView
+                                android:id="@+id/tv_sub_yet"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerHorizontal="true"
+                                android:fontFamily="@font/nanumsbold_e"
+                                android:text="요금제를 선택해주세요"
+                                android:textSize="18dp"
+                                android:layout_marginTop="10dp"
+                                android:translationZ="11dp" />
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent"
+                                    android:orientation="horizontal"
+                                    android:layout_marginTop="15dp">
+
+                                <LinearLayout
+                                    android:id="@+id/gb_text"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="horizontal"
+                                    android:gravity="center_vertical">
+
+                                    <ImageView
+                                        android:layout_width="20dp"
+                                        android:layout_height="20dp"
+                                        android:background="@drawable/icon_bg"
+                                        android:padding="2.5dp"
+                                        android:src="@drawable/ic_data"
+                                        app:tint="#734BDF" />
+
+                                    <TextView
+                                        style="@style/PlanText"
+                                    android:text="0GB"
+                                        />
+                                </LinearLayout>
+                                <LinearLayout
+                                    android:id="@+id/speed_text_container"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="match_parent"
+                                    android:orientation="horizontal"
+                                    android:gravity="center_vertical"
+                                    android:layout_marginLeft="10dp">
+
+                                    <ImageView
+                                        android:layout_width="20dp"
+                                        android:layout_height="20dp"
+                                        android:background="@drawable/icon_bg"
+                                        android:padding="2.5dp"
+                                        android:src="@drawable/ic_speed"
+                                        app:tint="#734BDF" />
+
+                                    <TextView
+                                        android:id="@+id/mbps_text"
+                                        style="@style/PlanText"
+                                        android:text="소진 시 0Mbps"/>
+                                </LinearLayout>
+
+                                </LinearLayout>
+                                <View
+                                    android:layout_width="match_parent"
+                                    android:layout_height="1dp"
+                                    android:layout_centerInParent="true"
+                                    android:background="#D2D2D2"
+                                    android:layout_marginVertical="13dp"/>
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:gravity="center_vertical">
+
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginRight="10dp"
+                                        android:textSize="12dp"
+                                        android:text="월 이용료"/>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:textColor="#764BE0"
+                                        android:textSize="20dp"
+                                        android:text="56,100"/>
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="원 / 월"/>
+
+                                    <Space
+                                        android:layout_width="0dp"
+                                        android:layout_height="0dp"
+                                        android:layout_weight="1" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/button"
+                                style="@style/YoringActionButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="30dp"
+                                android:minWidth="100dp"
+                                android:layout_gravity="fill_horizontal"
+                                android:text="상세 보기" />
+
+                                </LinearLayout>
+                            </LinearLayout>
+
+                        </FrameLayout>
+
+
+                    <ImageView
+                        android:layout_width="110dp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ringco_m1"
+                        android:adjustViewBounds="true"
+                        android:scaleType="fitCenter"
+                        android:layout_alignParentEnd="true"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginRight="35dp"
+                        />
+
+                </RelativeLayout>
+
+            <RelativeLayout
                 android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/plansearch"
+                    android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:adjustViewBounds="true"
+                android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/plansearch" />
+
+            </RelativeLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textSize="15dp"
                 android:text="통신사 별 멤버십 확인하기"
-                android:layout_below="@+id/viewPager"
+                android:layout_below="@+id/plansearch"
                 android:id="@+id/tv_membership"
                 android:layout_marginTop="20dp"
-                android:layout_marginLeft="30dp"
                 android:fontFamily="@font/nanumsbold_e" />
 
             <LinearLayout
@@ -115,38 +220,39 @@
                 android:id="@+id/linear_membership"
                 android:layout_below="@+id/tv_membership"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                android:layout_height="70dp"
                 android:gravity="center"
-                android:orientation="horizontal" >
+                android:orientation="horizontal">
 
                 <ImageButton
-                    android:id="@+id/imb_skt_membership"
-                    android:layout_width="80dp"
+                    style="@style/TelecomSiteButton"
+                    android:id="@+id/skt_url"
+                    android:layout_width="wrap_content"
                     android:layout_height="match_parent"
-                    android:layout_marginLeft="30dp"
-                    android:background="@android:color/transparent"
-                    android:padding="0dp"
                     android:scaleType="fitCenter"
-                    android:src="@drawable/skt_membership" />
+                    android:src="@drawable/skt_logo"
+                    android:layout_weight="1"/>
 
                 <ImageButton
-                    android:src="@drawable/kt_membership"
-                    android:layout_width="80dp"
-                    android:layout_height="50dp"
+                    style="@style/TelecomSiteButton"
+                    android:id="@+id/lg_url"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
                     android:scaleType="fitCenter"
-                    android:padding="0dp"
-                    android:background="@android:color/transparent"
-                    android:id="@+id/imb_kt_membership" />
+                    android:src="@drawable/lg_logo"
+                    android:layout_weight="1"/>
 
                 <ImageButton
-                    android:layout_marginRight="30dp"
-                    android:src="@drawable/lg_membership"
-                    android:layout_width="80dp"
-                    android:layout_height="50dp"
+                    android:padding="12dp"
+                    style="@style/TelecomSiteButton"
+                    android:id="@+id/kt_url"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
                     android:scaleType="fitCenter"
-                    android:padding="0dp"
-                    android:background="@android:color/transparent"
-                    android:id="@+id/imb_lg_membership" />
+                    android:src="@drawable/kt_logo"
+                    android:layout_weight="1"/>
+
+
 
             </LinearLayout>
 
@@ -155,7 +261,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_below="@+id/linear_membership"
-                android:layout_marginLeft="30dp"
                 android:layout_marginTop="50dp"
                 android:fontFamily="@font/nanumsbold_e"
                 android:text="어떤 요금제가 좋을지 추천 받아보세요"
@@ -163,7 +268,6 @@
 
             <TableLayout
                 android:layout_marginRight="15dp"
-                android:layout_marginLeft="25dp"
                 android:layout_marginBottom="20dp"
                 android:layout_marginTop="15dp"
                 android:layout_width="match_parent"
@@ -172,32 +276,130 @@
                 android:id="@+id/table1"
                 android:layout_below="@+id/tv_recommend">
 
+
                 <TableRow
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content">
 
-                    <ImageButton
-                        android:id="@+id/btn_recommend"
-                        android:layout_width="200dp"
-                        android:layout_height="150dp"
-                        android:layout_marginBottom="30dp"
+                    <FrameLayout
+                        android:id="@+id/btn_recommend_lite"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
                         android:layout_weight="1"
-                        android:background="@android:color/transparent"
-                        android:padding="0dp"
-                        android:scaleType="fitCenter"
-                        android:src="@drawable/simple_recommend" />
+                        android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:focusable="true">
 
-                    <ImageButton
-                        android:id="@+id/btn_detail_recommend"
-                        android:layout_width="200dp"
-                        android:layout_height="150dp"
-                        android:layout_marginLeft="10dp"
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+                            android:layout_gravity="top"
+                            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+
+                            app:cardBackgroundColor="#FBEFFA"
+                            app:cardCornerRadius="10dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#F4E0F2"
+                            app:strokeWidth="1dp"
+                            android:id="@+id/lite_button"/>
+
+                        <ImageView
+                            android:layout_width="70dp"
+                            android:layout_height="70dp"
+                            android:layout_gravity="center|end"
+                            android:layout_marginRight="10dp"
+                            android:src="@drawable/lite_icon" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_gravity="center|start"
+                            android:layout_marginLeft="10dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="간단한 추천"
+                                android:textColor="#912E9D"
+                                style="@style/Bold"/>
+
+                            <TextView
+                                android:includeFontPadding="false"
+                                android:lineSpacingExtra="5dp"
+                                android:lineSpacingMultiplier="1.0"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:text="간단한 입력만으로\n빠르고 간단하게\n요금제를 추천해 드려요!"
+                                android:textColor="@color/dark_gray"
+                                style="@style/Regular"
+                                android:textSize="8sp" />
+                        </LinearLayout>
+
+                    </FrameLayout>
+
+                    <FrameLayout
+                        android:id="@+id/btn_recommend_detail"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="5dp"
                         android:layout_weight="1"
-                        android:background="@android:color/transparent"
-                        android:padding="0dp"
-                        android:scaleType="fitCenter"
-                        android:src="@drawable/detail_recommend" />
+                        android:clickable="true"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        android:focusable="true">
 
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="match_parent"
+                            android:layout_height="90dp"
+                            android:layout_gravity="top"
+                            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+
+                            app:cardBackgroundColor="#F0F1FD"
+                            app:cardCornerRadius="10dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#E4E5FD"
+                            app:strokeWidth="1dp"
+                            android:id="@+id/detail_button"/>
+
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:layout_gravity="center|end"
+                            android:layout_marginRight="10dp"
+                            android:src="@drawable/detail_icon" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="15dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="자세한 추천"
+                                android:textColor="#4C3CD9"
+                                android:textStyle="bold"/>
+
+                            <TextView
+                                android:includeFontPadding="false"
+                                android:lineSpacingExtra="5dp"
+                                android:lineSpacingMultiplier="1.0"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:text="여러 카테고리 별로\n나에게 가장 알맞는 요금제를\n추천해 드려요!"
+                                android:textColor="@color/dark_gray"
+                                style="@style/Regular"
+                                android:textSize="8sp" />
+                        </LinearLayout>
+
+                    </FrameLayout>
                 </TableRow>
 
                 <TextView
@@ -208,7 +410,8 @@
                     android:layout_below="@+id/linear_membership"
                     android:layout_marginLeft="5dp"
                     android:id="@+id/tv_news"
-                    android:fontFamily="@font/nanumsbold_e" />
+                    android:fontFamily="@font/nanumsbold_e"
+                    android:layout_marginTop="10dp"/>
 
                 <HorizontalScrollView
                     android:layout_width="wrap_content"
@@ -278,7 +481,7 @@
 
             </TableLayout>
 
-        </RelativeLayout>
+        </LinearLayout>
     </ScrollView>
 
     <!-- 하단 탭 메뉴 -->
@@ -287,7 +490,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
-        android:background="@drawable/bottom"
+      style="@style/Navigation_background"
         android:layout_marginTop="50dp"
         app:itemTextAppearanceActive="@style/BottomNavigationViewLabel"
         app:itemTextAppearanceInactive="@style/BottomNavigationViewLabel"
@@ -295,5 +498,6 @@
         app:itemIconTint="@drawable/selector_bottom_navigation_item"
         app:itemTextColor="@android:color/black"
         app:menu="@menu/bottom_navigation_menu" />
+
 
 </RelativeLayout>

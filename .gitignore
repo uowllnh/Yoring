@@ -9,6 +9,8 @@ google-services.json
 # Log/OS files
 *.log
 .DS_Store
+__pycache__/
+*.py[cod]
 
 # Android Studio generated files and folders
 captures/

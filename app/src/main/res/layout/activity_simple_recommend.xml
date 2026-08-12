@@ -1,19 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    tools:context=".MainPage">
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#ffffff"
+        tools:context=".MainPage"
+        android:fitsSystemWindows="false">
+
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar2"
-        android:layout_width="match_parent"
-        android:layout_height="30dp"
-        android:layout_marginBottom="20dp"
-        android:background="#00FFFFFF">
+        style="@style/toolbar">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center">
+        <TextView
+            style="@style/toolbarTitle"
+            android:text="데이터/가격 입력"/>
+        <TextView
+            style="@style/toolbarSub"
+            android:text="요금제 추천을 위해 정보를 입력해 주세요"/></LinearLayout>
     </androidx.appcompat.widget.Toolbar>
+
+
 
 
     <ScrollView
@@ -24,59 +38,41 @@
 
 
     <LinearLayout
+        android:layout_marginHorizontal="20dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="50dp"
+        android:padding="20dp"
         android:orientation="vertical"
         android:gravity="center">
 
 
         <TextView
-            android:orientation="vertical"
-            android:layout_marginTop="40dp"
-            android:gravity="center"
-            android:fontFamily="@font/nanumsbold_e"
             android:id="@+id/tv_write_data"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            style="@style/BoldE"
             android:text="원하는 데이터량과\n가격을 입력해 주세요"
-            android:textSize="25dp"/>
+            android:textSize="25dp"
+            />
 
         <TextView
             android:id="@+id/tv_check_notice"
-            android:fontFamily="@font/nanumsbold_e"
+            style="@style/Regular"
             android:layout_marginBottom="10dp"
-            android:gravity="center"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="30dp"
             android:text="현재 기기에서 수집되는 데이터량을\n자동 반영하려면 체크하세요"
             android:textSize="15dp"/>
 
 
-            <TextView
-                android:id="@+id/tv_explain"
-                android:fontFamily="@font/nanumsbold_e"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="자동 설정 시 평균 3개월 사용량 반영"
-                android:textSize="10dp"
-                android:layout_marginTop="5dp"
-                android:layout_marginBottom="10dp" />
-
-
-
-
             <Button
                 android:fontFamily="@font/nanumsbold_e"
                 android:layout_width="match_parent"
-                android:layout_height="30dp"
-                android:text="데이터량을 자동 반영합니다 ✓"
-                android:textSize="12dp"
-                android:layout_margin="30dp"
+                android:layout_height="60dp"
+                android:textSize="14dp"
                 android:id="@+id/btn_automatic"
-                android:background="@android:color/transparent"/>
-
+                style="@style/DataArrowButton"/>
 
 
         <SeekBar

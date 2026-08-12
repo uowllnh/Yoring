@@ -216,3 +216,49 @@ app
 - Firebase 연동 시 필요한 로컬 설정
 
 > Firebase 설정 파일과 실제 키 등 비밀 정보는 공개 저장소에 업로드하지 않습니다.
+
+### SKT 요금제 데이터 생성
+
+T world의 요금제 목록을 현재 앱의 `SubscriptionPlan` 형식으로 변환하려면 프로젝트
+루트에서 다음 명령을 실행합니다.
+
+```bash
+python3 tools/crawl_skt_plans.py
+```
+
+생성된 `firebase-skt-plans.json`은 Firebase 콘솔의 **Realtime Database → 데이터 →
+JSON 가져오기**에서 데이터베이스 루트에 가져올 수 있습니다. 기존
+`SubscriptionPlan`을 유지하며 합치려면 가져오기 전에 파일 내용을 확인하세요.
+
+목록 API는 상품명에 포함된 경우를 제외하면 5G/LTE 구분을 제공하지 않습니다.
+미확인 상품을 특정 망으로 저장해야 할 때만 다음 옵션을 사용합니다.
+
+```bash
+python3 tools/crawl_skt_plans.py --default-network 5G
+```
+
+KT 통합 요금제 목록도 같은 앱 데이터 형식으로 생성할 수 있습니다.
+
+```bash
+python3 tools/crawl_kt_plans.py
+```
+
+결과는 `firebase-kt-plans.json`에 생성됩니다. KT 응답은 JSON이 아닌 HTML이므로
+대표 상품과 세부 요금제 표를 함께 분석하며, 페이지 번호는 빈 목록이 나올 때까지
+자동으로 증가합니다.
+
+LG U+ 전체 요금제는 다음 명령으로 생성합니다.
+
+```bash
+python3 tools/crawl_lgu_plans.py
+```
+
+결과는 `firebase-lgu-plans.json`에 생성됩니다.
+
+SKT와 KT 결과를 Firebase에 한 번에 가져올 파일로 합치려면 다음을 실행합니다.
+
+```bash
+python3 tools/merge_plan_json.py \
+  firebase-skt-plans.json firebase-kt-plans.json firebase-lgu-plans.json \
+  -o firebase-all-plans.json
+```

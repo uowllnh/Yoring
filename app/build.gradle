@@ -6,21 +6,47 @@ plugins {
 
 Properties properties = new Properties()
 properties.load(project.rootProject.file('local.properties').newDataInputStream())
+def kakaoNativeAppKey =
+        properties.getProperty("kakao_native_app_key", "")
 
 android {
-    namespace 'com.example.yoringmain'
+    buildFeatures {
+        buildConfig = true
+    }
+    namespace 'com.yoring'
     compileSdk 36
 
     defaultConfig {
-        applicationId "com.example.yoringmain"
+        applicationId "com.yoring"
         minSdk 27 //30
         targetSdk 36
         versionCode 1
         versionName "1.0"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
-        buildConfigField "String", "KAKAO_NATIVE_APP_KEY", properties['kakao_native_app_key']
+        buildConfigField(
+                "String",
+                "KAKAO_NATIVE_APP_KEY",
+                "\"${kakaoNativeAppKey}\""
+        )
         resValue "string", "kakao_oauth_host", properties['kakao_oauth_host']
+    }
+
+    // Android resource references are name-based (R.drawable.foo), not
+    // path-based. Keep drawable files physically grouped in separate resource
+    // roots while exposing them through the same R.drawable namespace.
+    sourceSets {
+        main {
+            res.srcDirs = [
+                    'src/main/res',
+                    'src/main/res-ad',
+                    'src/main/res-button',
+                    'src/main/res-icon',
+                    'src/main/res-logo',
+                    'src/main/res-mascot',
+                    'src/main/res-phone'
+            ]
+        }
     }
 
     buildTypes {
@@ -56,7 +82,7 @@ dependencies {
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
     implementation 'com.google.firebase:firebase-database:20.3.0'
     implementation 'com.google.firebase:firebase-auth:22.3.1'
-    implementation 'androidx.core:core-ktx:+'
+    implementation 'androidx.core:core-ktx:1.16.0'
     implementation 'androidx.activity:activity:1.8.0'
     implementation "androidx.viewpager2:viewpager2:1.1.0" // ViewPager2
     testImplementation 'junit:junit:4.13.2'
